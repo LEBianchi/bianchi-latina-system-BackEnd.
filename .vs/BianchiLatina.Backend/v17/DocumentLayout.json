@@ -1,0 +1,533 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\controllers\\ventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\controllers\\ventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\dtos\\nuevoclientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\dtos\\nuevoclientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\data\\configurations\\clienteconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\data\\configurations\\clienteconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\services\\ventaservice.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\services\\ventaservice.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\controllers\\cajacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\controllers\\cajacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\data\\configurations\\cierrecajaconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\data\\configurations\\cierrecajaconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\models\\cierrecaja.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\models\\cierrecaja.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\NEW GAME\\Desktop\\BianchiLatina.Backend\\BianchiLatina.Backend\\Migrations\\20251223213351_CierreCajaTabla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\models\\movimientocaja.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\models\\movimientocaja.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\models\\detalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\models\\detalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\models\\cuota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\models\\cuota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\dtos\\nuevaventadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\dtos\\nuevaventadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\controllers\\cuotascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\controllers\\cuotascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\data\\configurations\\ventaconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\data\\configurations\\ventaconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\data\\configurations\\movimientocajaconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\data\\configurations\\movimientocajaconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\dtos\\movimientocajadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\dtos\\movimientocajadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\data\\configurations\\detalleventaconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\data\\configurations\\detalleventaconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\data\\configurations\\productoconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\data\\configurations\\productoconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\data\\configurations\\cuotaconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\data\\configurations\\cuotaconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\dtos\\detalleventaitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\dtos\\detalleventaitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\services\\productoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\services\\productoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\dtos\\productodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\dtos\\productodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\bianchilatina.backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\bianchilatina.backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\migrations\\20251223214228_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\migrations\\20251223214228_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|c:\\users\\userr\\onedrive\\escritorio\\bianchilatina-system\\back\\bianchi-latina-system-backend.-main\\bianchilatina.backend\\migrations\\20251225204650_agregolocalidadcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F9DFF6-5FC6-4B00-8A6B-E9C3CC761292}|BianchiLatina.Backend\\BianchiLatina.Backend.csproj|solutionrelative:bianchilatina.backend\\migrations\\20251225204650_agregolocalidadcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20251225204650_AgregoLocalidadCliente.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Migrations\\20251225204650_AgregoLocalidadCliente.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Migrations\\20251225204650_AgregoLocalidadCliente.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Migrations\\20251225204650_AgregoLocalidadCliente.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Migrations\\20251225204650_AgregoLocalidadCliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T20:46:50.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20251223214228_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Migrations\\20251223214228_Initial.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Migrations\\20251223214228_Initial.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Migrations\\20251223214228_Initial.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Migrations\\20251223214228_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T21:42:28.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VentasController.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Controllers\\VentasController.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Controllers\\VentasController.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Controllers\\VentasController.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Controllers\\VentasController.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAFIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T02:46:50.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VentaService.cs.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Services\\VentaService.cs.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Services\\VentaService.cs.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Services\\VentaService.cs.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Services\\VentaService.cs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T02:44:49.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CierreCajaConfigurations.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Data\\Configurations\\CierreCajaConfigurations.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Data\\Configurations\\CierreCajaConfigurations.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Data\\Configurations\\CierreCajaConfigurations.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Data\\Configurations\\CierreCajaConfigurations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T21:32:31.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CierreCaja.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Models\\CierreCaja.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Models\\CierreCaja.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Models\\CierreCaja.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Models\\CierreCaja.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T21:31:57.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CajaController.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Controllers\\CajaController.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Controllers\\CajaController.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Controllers\\CajaController.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Controllers\\CajaController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAiwHcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T04:31:24.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T00:44:49.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20251223213351_CierreCajaTabla.cs",
+              "DocumentMoniker": "C:\\Users\\NEW GAME\\Desktop\\BianchiLatina.Backend\\BianchiLatina.Backend\\Migrations\\20251223213351_CierreCajaTabla.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\NEW GAME\\Desktop\\BianchiLatina.Backend\\BianchiLatina.Backend\\Migrations\\20251223213351_CierreCajaTabla.cs",
+              "ToolTip": "C:\\Users\\NEW GAME\\Desktop\\BianchiLatina.Backend\\BianchiLatina.Backend\\Migrations\\20251223213351_CierreCajaTabla.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\NEW GAME\\Desktop\\BianchiLatina.Backend\\BianchiLatina.Backend\\Migrations\\20251223213351_CierreCajaTabla.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T21:33:51.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClienteConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Data\\Configurations\\ClienteConfiguration.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Data\\Configurations\\ClienteConfiguration.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Data\\Configurations\\ClienteConfiguration.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Data\\Configurations\\ClienteConfiguration.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAkwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T02:55:09.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Controllers\\ClientesController.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Controllers\\ClientesController.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAwwLEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T03:11:26.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MovimientoCaja.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Models\\MovimientoCaja.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Models\\MovimientoCaja.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Models\\MovimientoCaja.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Models\\MovimientoCaja.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T00:20:07.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Models\\Cliente.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T00:18:08.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Venta.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Models\\Venta.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Models\\Venta.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Models\\Venta.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Models\\Venta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T00:19:00.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductosController.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Controllers\\ProductosController.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Controllers\\ProductosController.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Controllers\\ProductosController.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Controllers\\ProductosController.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAYwI4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T01:06:29.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DetalleVenta.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Models\\DetalleVenta.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Models\\DetalleVenta.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Models\\DetalleVenta.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Models\\DetalleVenta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T00:19:21.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Cuota.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Models\\Cuota.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Models\\Cuota.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Models\\Cuota.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Models\\Cuota.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T00:19:37.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "NuevaVentaDto.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\DTOs\\NuevaVentaDto.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\DTOs\\NuevaVentaDto.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\DTOs\\NuevaVentaDto.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\DTOs\\NuevaVentaDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T02:43:18.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Models\\Producto.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Models\\Producto.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Models\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T00:18:44.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CuotasController.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Controllers\\CuotasController.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Controllers\\CuotasController.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Controllers\\CuotasController.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Controllers\\CuotasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T02:47:50.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "VentaConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Data\\Configurations\\VentaConfiguration.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Data\\Configurations\\VentaConfiguration.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Data\\Configurations\\VentaConfiguration.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Data\\Configurations\\VentaConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T02:55:40.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MovimientoCajaConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Data\\Configurations\\MovimientoCajaConfiguration.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Data\\Configurations\\MovimientoCajaConfiguration.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Data\\Configurations\\MovimientoCajaConfiguration.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Data\\Configurations\\MovimientoCajaConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T02:57:02.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Program.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Program.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Program.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Program.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAkwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T00:12:23.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NuevoClienteDto.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\DTOs\\NuevoClienteDto.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\DTOs\\NuevoClienteDto.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\DTOs\\NuevoClienteDto.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\DTOs\\NuevoClienteDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T03:14:26.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MovimientoCajaDto.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\DTOs\\MovimientoCajaDto.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\DTOs\\MovimientoCajaDto.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\DTOs\\MovimientoCajaDto.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\DTOs\\MovimientoCajaDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T02:52:06.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DetalleVentaConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Data\\Configurations\\DetalleVentaConfiguration.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Data\\Configurations\\DetalleVentaConfiguration.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Data\\Configurations\\DetalleVentaConfiguration.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Data\\Configurations\\DetalleVentaConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T02:55:55.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ProductoConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Data\\Configurations\\ProductoConfiguration.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Data\\Configurations\\ProductoConfiguration.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Data\\Configurations\\ProductoConfiguration.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Data\\Configurations\\ProductoConfiguration.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T00:47:45.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CuotaConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Data\\Configurations\\CuotaConfiguration.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Data\\Configurations\\CuotaConfiguration.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Data\\Configurations\\CuotaConfiguration.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Data\\Configurations\\CuotaConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T02:56:50.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DetalleVentaItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\DTOs\\DetalleVentaItemDto.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\DTOs\\DetalleVentaItemDto.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\DTOs\\DetalleVentaItemDto.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\DTOs\\DetalleVentaItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T02:43:58.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ProductoService.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Services\\ProductoService.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\Services\\ProductoService.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\Services\\ProductoService.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\Services\\ProductoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T01:02:28.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ProductoDto.cs",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\DTOs\\ProductoDto.cs",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\DTOs\\ProductoDto.cs",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\DTOs\\ProductoDto.cs",
+              "RelativeToolTip": "BianchiLatina.Backend\\DTOs\\ProductoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T01:04:35.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BianchiLatina.Backend.csproj",
+              "DocumentMoniker": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\BianchiLatina.Backend.csproj",
+              "RelativeDocumentMoniker": "BianchiLatina.Backend\\BianchiLatina.Backend.csproj",
+              "ToolTip": "C:\\Users\\userr\\OneDrive\\Escritorio\\BianchiLatina-system\\back\\bianchi-latina-system-BackEnd.-main\\BianchiLatina.Backend\\BianchiLatina.Backend.csproj",
+              "RelativeToolTip": "BianchiLatina.Backend\\BianchiLatina.Backend.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-23T00:15:12.421Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
