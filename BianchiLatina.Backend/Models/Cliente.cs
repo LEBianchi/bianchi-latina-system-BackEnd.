@@ -1,4 +1,6 @@
-﻿namespace BianchiLatina.Backend.Models
+﻿using System.Collections.Generic;
+
+namespace BianchiLatina.Backend.Models
 {
     public class Cliente
     {
@@ -9,5 +11,9 @@
         public string Localidad { get; set; } = "Monteros";
         public List<Venta> Ventas { get; set; } = new List<Venta>();
         public string Direccion { get; set; } = string.Empty; // Para envíos/cobranza
+        public decimal DeudaLibreta { get; set; } = 0;
+        public DateTime? UltimoPagoLibreta { get; set; }
+
+        public List<MovimientoLibreta> MovimientoLibretas { get; set; } = new List<MovimientoLibreta>();
     }
 }

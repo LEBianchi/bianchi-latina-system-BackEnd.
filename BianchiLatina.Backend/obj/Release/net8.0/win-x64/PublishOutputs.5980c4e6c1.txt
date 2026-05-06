@@ -1,5 +1,0 @@
-C:\Users\userr\OneDrive\Escritorio\appsettings.Development.json
-C:\Users\userr\OneDrive\Escritorio\appsettings.json
-C:\Users\userr\OneDrive\Escritorio\BianchiLatina.Backend.pdb
-C:\Users\userr\OneDrive\Escritorio\LatoFont\OFL.txt
-C:\Users\userr\OneDrive\Escritorio\BianchiLatina.Backend.exe

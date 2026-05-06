@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BianchiLatina.Backend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ee79ce83ade8d9b316d17e0fd05c490b92387496")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c7bfaa90682163b92ba183e91ff09cff0e263c91")]
 [assembly: System.Reflection.AssemblyProductAttribute("BianchiLatina.Backend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BianchiLatina.Backend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

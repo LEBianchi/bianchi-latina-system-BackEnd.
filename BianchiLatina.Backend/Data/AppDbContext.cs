@@ -17,6 +17,7 @@ namespace BianchiLatina.Backend.Data
         public DbSet<Cuota> Cuotas { get; set; }
         public DbSet<MovimientoCaja> MovimientosCaja { get; set; }
         public DbSet<CierreCaja> CierresCaja { get; set; }
+        public DbSet<MovimientoLibreta> MovimientosLibreta { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
