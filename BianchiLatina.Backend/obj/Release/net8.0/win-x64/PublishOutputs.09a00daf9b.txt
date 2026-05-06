@@ -1,0 +1,5 @@
+C:\Users\userr\OneDrive\Escritorio\BianchiLatina_Build\appsettings.Development.json
+C:\Users\userr\OneDrive\Escritorio\BianchiLatina_Build\appsettings.json
+C:\Users\userr\OneDrive\Escritorio\BianchiLatina_Build\BianchiLatina.Backend.pdb
+C:\Users\userr\OneDrive\Escritorio\BianchiLatina_Build\LatoFont\OFL.txt
+C:\Users\userr\OneDrive\Escritorio\BianchiLatina_Build\BianchiLatina.Backend.exe
